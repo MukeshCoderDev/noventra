@@ -1,0 +1,6 @@
+{
+  "name": "Vera Neural — AI Woman Profile",
+  "description": "Adaptive multimodal AI persona showcase featuring neural cognitive mapping, acoustic cadence calibration, and latency benchmarks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
